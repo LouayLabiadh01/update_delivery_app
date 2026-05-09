@@ -1,0 +1,21 @@
+.expo
+.DS_Store
+node_modules/
+android/
+ios/
+build/
+.idea
+.gradle
+.buckd/
+*.keystore
+!debug.keystore
+.jsbundle
+/ios/Pods/
+.expo/
+web-build/
+# Only ignore sensitive files, not config
+google-service-account*.json
+*-service-account.json
+*-private-key.pem
+*.pem
+*.key
